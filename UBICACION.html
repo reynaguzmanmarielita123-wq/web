@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Ropa - Ubicación</title>
+  <link rel="stylesheet" href="styleubicacion.css">
+</head>
+<body>
+  <header>
+    <h1>ESCOGE TU UBICACIÓN</h1>
+    <button id="abrirModal" class="btn-ubicacion">Seleccionar ubicación</button>
+  </header>
+
+  <!-- Modal -->
+  <div id="modalUbicacion" class="modal">
+    <div class="modal-contenido">
+      <span id="cerrarModal" class="cerrar">&times;</span>
+      <h2>Elige tu ubicación</h2>
+
+      <!-- Selección de país -->
+      <label for="paises">País:</label>
+      <select id="paises">
+        <option value="">-- Selecciona un país --</option>
+        <option value="argentina">🇦🇷 Argentina</option>
+        <option value="bolivia">🇧🇴 Bolivia</option>
+        <option value="brasil">🇧🇷 Brasil</option>
+        <option value="chile">🇨🇱 Chile</option>
+        <option value="colombia">🇨🇴 Colombia</option>
+        <option value="ecuador">🇪🇨 Ecuador</option>
+        <option value="guyana">🇬🇾 Guyana</option>
+        <option value="paraguay">🇵🇾 Paraguay</option>
+        <option value="peru">🇵🇪 Perú</option>
+        <option value="surinam">🇸🇷 Surinam</option>
+        <option value="uruguay">🇺🇾 Uruguay</option>
+        <option value="venezuela">🇻🇪 Venezuela</option>
+      </select>
+
+      <!-- Selección de ciudad -->
+      <div id="ciudad-container" style="display:none; margin-top:15px;">
+        <label for="ciudades">Ciudad:</label>
+        <select id="ciudades">
+          <option value="">-- Selecciona una ciudad --</option>
+        </select>
+      </div>
+
+      <button id="confirmarUbicacion" class="btn-confirmar">Confirmar ubicación</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
